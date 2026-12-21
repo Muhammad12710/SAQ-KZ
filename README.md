@@ -84,4 +84,4 @@ Run `node test_client.cjs` for client assertions and `python -m unittest test_sa
 - This product uses data from the NVD API but is not endorsed or certified by the NVD.
 - [MITRE ATT&CK terms](assets/mitlicense) · [Phishing.Database terms](assets/phlicense) · [Other inputs](SOURCES.md). Third-party content remains subject to its own terms. No blanket license for the original code has been selected.
 
-Built by [Mukhammad Olimov](https://www.linkedin.com/in/mukhammad-olimov-8801a831b/) with AI-assisted development.
+SAQ was designed and implemented by [Mukhammad Olimov](https://www.linkedin.com/in/mukhammad-olimov-8801a831b/).
