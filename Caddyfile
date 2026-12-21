@@ -1,0 +1,14 @@
+{$SAQ_DOMAIN} {
+    header {
+        Strict-Transport-Security "max-age=86400"
+        X-Frame-Options "DENY"
+        -Server
+    }
+    encode zstd gzip
+    request_body {
+        max_size 16KB
+    }
+    reverse_proxy saq:8765 {
+        header_up X-Real-IP {remote_host}
+    }
+}

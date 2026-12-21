@@ -1,0 +1,4 @@
+services:
+  saq:
+    environment:
+      SAQ_PUBLIC_ONLY: "1"

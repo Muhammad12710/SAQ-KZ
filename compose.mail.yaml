@@ -1,0 +1,9 @@
+services:
+  saq:
+    environment:
+      SAQ_MAIL_CONFIG: /run/secrets/mail
+    secrets:
+      - mail
+secrets:
+  mail:
+    file: ./mail.json

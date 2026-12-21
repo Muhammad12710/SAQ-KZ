@@ -1,0 +1,5 @@
+{
+ "enabled": false, "host":"smtp.example.org", "port":465,
+ "username":"alerts@example.org", "password":"", "sender":"alerts@example.org",
+ "recipients":[{"address":"analyst@example.org","language":"kk","products":["Microsoft","Fortinet"],"min_cvss":9,"confirmed":false}]
+}

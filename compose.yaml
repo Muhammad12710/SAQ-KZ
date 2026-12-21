@@ -1,0 +1,36 @@
+name: saq
+services:
+  saq:
+    build: .
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:size=64M
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - records:/opt/saq/data
+    logging:
+      options:
+        max-size: 10m
+        max-file: "3"
+  gateway:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      saq:
+        condition: service_healthy
+    environment:
+      SAQ_DOMAIN: ${SAQ_DOMAIN:?Set SAQ_DOMAIN in .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - tls:/data
+      - config:/config
+volumes:
+  records:
+  tls:
+  config:
