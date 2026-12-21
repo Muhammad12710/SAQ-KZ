@@ -1,0 +1,11 @@
+data/*
+!data/catalog.gz
+*.sqlite*
+*.db
+.env*
+mail.json
+.venv/
+__pycache__/
+dist/
+*.key
+*.pem
