@@ -9,3 +9,6 @@ __pycache__/
 dist/
 *.key
 *.pem
+
+benchmark/__pycache__/
+/results*.json

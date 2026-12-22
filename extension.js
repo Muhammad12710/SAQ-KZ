@@ -527,6 +527,7 @@ function extraNames() {
     t("Антифишинг", "Антифишинг", "Anti-phishing"),
     t("База ATT&CK", "ATT&CK базасы", "ATT&CK library"),
     t("Уведомления", "Хабарламалар", "Alerts"),
+    "AI Benchmark",
   ];
 }
 function localStrip() {
@@ -555,6 +556,7 @@ function licenses() {
   show("SAQ · Data", `<p>${esc(intel.license)}</p>`);
 }
 const deepLinks = {
+  benchmark: 13,
   kazakhstan: 9,
   phishing: 10,
   attack: 11,

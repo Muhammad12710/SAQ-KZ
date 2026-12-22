@@ -246,7 +246,7 @@ function shell() {
   $("#side").className = "";
   $("#side").innerHTML =
     logo +
-    [0, 9, 10, 1, 2, 3, 12, 11, 8, 4, 5, 6, 7]
+    [0, 9, 10, 13, 1, 2, 3, 12, 11, 8, 4, 5, 6, 7]
       .map((i) =>
         publicView && [4, 5, 7].includes(i)
           ? ""
@@ -259,7 +259,7 @@ function shell() {
                   : "") +
             (i == 7 && user?.role != "admin"
               ? ""
-              : `<button class="${page === i ? "active" : ""}" onclick="go(${i})">${icon({ 7: 5, 8: 2, 9: 15, 10: 1, 11: 6, 12: 14 }[i] ?? i)}${names()[i]}${i === 12 && watch.length ? `<small class="spacer"></small>${rows.filter(fresh).length}` : ""}${i === 3 ? `<small class="spacer"></small>${star.size}` : ""}</button>`),
+              : `<button class="${page === i ? "active" : ""}" onclick="go(${i})">${icon({ 7: 5, 8: 2, 9: 15, 10: 1, 11: 6, 12: 14, 13: 15 }[i] ?? i)}${names()[i]}${i === 12 && watch.length ? `<small class="spacer"></small>${rows.filter(fresh).length}` : ""}${i === 3 ? `<small class="spacer"></small>${star.size}` : ""}</button>`),
       )
       .join("") +
     `<div class="spacer"></div><div class="foot">KAZAKHSTAN · UTC+5<br>SAQ &nbsp; v2.0 · M. Olimov</div>`;
@@ -701,7 +701,7 @@ let opened = false;
 function render() {
   shell();
   main.innerHTML =
-    (page == 0
+    (page === 13 ? Lab.pageHtml() : page == 0
       ? dashboard()
       : page <= 3
         ? catalog()

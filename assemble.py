@@ -8,6 +8,6 @@ def source(p):
 
 refs = source("assets/intel.json")
 assert loads(refs)["db"] and "<" not in refs
-bundle = source("core.js") + "\n" + source("extension.js")
+bundle = "const BENCH_DATA=" + source("benchmark/data.json").replace("<",r"\u003c") + ";\n" + source("benchmark/ui.js") + "\n" + source("core.js") + "\n" + source("extension.js")
 (root / "static/main.js").write_text(bundle, encoding="utf8")
 (root / "static/refs.js").write_text("window.SAQDATA="+refs+";",encoding="utf8")

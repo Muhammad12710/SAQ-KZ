@@ -268,6 +268,6 @@ async function refreshPublic() {
     cat = cache;
     rows = cache.rows;
     vectors = null;
-    if (![10,11].includes(page)) render();
+    if (![10,11,13].includes(page)) render();
   }
 }

@@ -1,5 +1,7 @@
 # SAQ · Threat Intelligence for Kazakhstan
 
+[**SAQ AI Security Benchmark**](https://saqintel.pages.dev/#benchmark) · [Қазақша / Русский / English — methodology and local runner](benchmark/README.md)
+
 [**Open SAQ**](https://saqintel.pages.dev/) · [Қазақстан](https://saqintel.pages.dev/#kazakhstan) · [SOC brief](https://saqintel.pages.dev/#brief) · [Deployment](DEPLOY.md) · [Sources](SOURCES.md)
 
 **Қазақша** · SAQ — Қазақстанда әзірленген тәуелсіз жоба. Интерфейс әдепкіде қазақ тілінде ашылады. Өзіңіз қолданатын өнімдерді «Таңдаулылар» бөліміне қосып, «SOC шолуы» арқылы тексеруді қажет ететін осалдықтарды қараңыз. Картада ашық дереккөздердегі хабарламалар көрсетіледі.
